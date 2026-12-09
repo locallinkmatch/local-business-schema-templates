@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "@id": "https://www.example.com/#business",
+  "name": "[Business Name]",
+  "description": "[One or two sentences about your cafe business, in the same words as on the page.]",
+  "url": "https://www.example.com/",
+  "telephone": "+1-555-555-0100",
+  "image": [
+    "https://www.example.com/images/cafe.jpg"
+  ],
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Street Address]",
+    "addressLocality": "[City]",
+    "addressRegion": "[State or Province]",
+    "postalCode": "[Postal Code]",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 12.34567,
+    "longitude": -12.34567
+  },
+  "hasMap": "https://www.google.com/maps?cid=0000000000000000000",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "06:30",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "07:30",
+      "closes": "17:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/your-restaurant",
+    "https://www.instagram.com/your-restaurant",
+    "https://www.yelp.com/biz/your-restaurant"
+  ],
+  "servesCuisine": [
+    "Coffee",
+    "[Other, e.g. Baked goods]"
+  ],
+  "menu": "https://www.example.com/menu/"
+}

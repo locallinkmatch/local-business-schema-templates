@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://www.example.com/#business",
+  "name": "[Business Name]",
+  "description": "[One or two sentences about your restaurant business, in the same words as on the page.]",
+  "url": "https://www.example.com/",
+  "telephone": "+1-555-555-0100",
+  "image": [
+    "https://www.example.com/images/dining-room.jpg"
+  ],
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Street Address]",
+    "addressLocality": "[City]",
+    "addressRegion": "[State or Province]",
+    "postalCode": "[Postal Code]",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 12.34567,
+    "longitude": -12.34567
+  },
+  "hasMap": "https://www.google.com/maps?cid=0000000000000000000",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "11:30",
+      "closes": "22:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "11:30",
+      "closes": "23:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Sunday"
+      ],
+      "opens": "11:30",
+      "closes": "21:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/your-restaurant",
+    "https://www.instagram.com/your-restaurant",
+    "https://www.yelp.com/biz/your-restaurant"
+  ],
+  "servesCuisine": [
+    "[Cuisine, e.g. Italian]"
+  ],
+  "menu": "https://www.example.com/menu/",
+  "acceptsReservations": true
+}

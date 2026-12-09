@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "@id": "https://www.example.com/#business",
+  "name": "[Business Name]",
+  "description": "[One or two sentences about your auto repair business, in the same words as on the page.]",
+  "url": "https://www.example.com/",
+  "telephone": "+1-555-555-0100",
+  "image": [
+    "https://www.example.com/images/shop.jpg"
+  ],
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Street Address]",
+    "addressLocality": "[City]",
+    "addressRegion": "[State or Province]",
+    "postalCode": "[Postal Code]",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 12.34567,
+    "longitude": -12.34567
+  },
+  "hasMap": "https://www.google.com/maps?cid=0000000000000000000",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "[City]"
+    },
+    {
+      "@type": "City",
+      "name": "[Nearby City]"
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "07:30",
+      "closes": "17:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "13:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/your-business",
+    "https://www.yelp.com/biz/your-business",
+    "https://www.bbb.org/your-business-profile"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Auto repair services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Oil changes"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Brake repair"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Engine diagnostics"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Wheel alignment"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Pre-purchase inspections"
+        }
+      }
+    ]
+  }
+}

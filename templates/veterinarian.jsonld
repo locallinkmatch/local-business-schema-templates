@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "VeterinaryCare",
+    "LocalBusiness"
+  ],
+  "@id": "https://www.example.com/#business",
+  "name": "[Business Name]",
+  "description": "[One or two sentences about your veterinary business, in the same words as on the page.]",
+  "url": "https://www.example.com/",
+  "telephone": "+1-555-555-0100",
+  "image": [
+    "https://www.example.com/images/clinic.jpg"
+  ],
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Street Address]",
+    "addressLocality": "[City]",
+    "addressRegion": "[State or Province]",
+    "postalCode": "[Postal Code]",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 12.34567,
+    "longitude": -12.34567
+  },
+  "hasMap": "https://www.google.com/maps?cid=0000000000000000000",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "[City]"
+    },
+    {
+      "@type": "City",
+      "name": "[Nearby City]"
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "08:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "16:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "13:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/your-practice",
+    "https://www.instagram.com/your-practice"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Veterinary services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Wellness exams"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Vaccinations"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Spay and neuter surgery"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Pet dental care"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Urgent care"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Locksmith",
+  "@id": "https://www.example.com/#business",
+  "name": "[Business Name]",
+  "description": "[One or two sentences about your locksmith business, in the same words as on the page.]",
+  "url": "https://www.example.com/",
+  "telephone": "+1-555-555-0100",
+  "image": [
+    "https://www.example.com/images/service-van.jpg"
+  ],
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Street Address]",
+    "addressLocality": "[City]",
+    "addressRegion": "[State or Province]",
+    "postalCode": "[Postal Code]",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 12.34567,
+    "longitude": -12.34567
+  },
+  "hasMap": "https://www.google.com/maps?cid=0000000000000000000",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "[City]"
+    },
+    {
+      "@type": "City",
+      "name": "[Nearby City]"
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/your-business",
+    "https://www.yelp.com/biz/your-business",
+    "https://www.bbb.org/your-business-profile"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Locksmith services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Lockout service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Lock rekeying"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Lock installation"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Smart lock installation"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Car key replacement"
+        }
+      }
+    ]
+  }
+}
