@@ -194,6 +194,6 @@ Want another trade? Open an issue or a pull request. Use the most specific type 
 
 ## About
 
-These templates are maintained by [LocalLinkMatch](https://locallinkmatch.com/), a service for finding partner businesses in complementary local trades.
+These templates are maintained by [LocalLinkMatch](https://locallinkmatch.com/). LocalLinkMatch matches local businesses whose services fit together, such as a roofer and a gutter installer, or a realtor and a home inspector, so they can refer customers and create useful content together.
 
 Released under the [MIT No Attribution license](LICENSE): copy them into any site, no credit needed.
